@@ -1,0 +1,16 @@
+id,name,description,contact_person,email,phone,address,is_active
+1,"Tech Solutions SARL","Fournisseur spécialisé en équipements informatiques et électroniques","Jean Martin","j.martin@techsolutions.fr","01.45.67.89.12","15 rue de la Technologie, 75001 Paris",true
+2,"Green Supply Co","Fournisseur de produits écologiques et durables","Marie Dubois","m.dubois@greensupply.com","02.34.56.78.90","28 avenue de l'Environnement, 69002 Lyon",true
+3,"Industrial Components","Composants industriels et mécaniques de précision","Pierre Leclerc","p.leclerc@indcomp.fr","03.23.45.67.89","42 zone industrielle, 13003 Marseille",true
+4,"Office Supplies Plus","Fournitures de bureau et matériel de présentation","Sophie Bernard","s.bernard@officesupplies.fr","04.12.34.56.78","7 boulevard du Commerce, 31000 Toulouse",true
+5,"Fresh Food Distribution","Distribution de produits alimentaires frais et surgelés","Antoine Petit","a.petit@freshfood.fr","05.67.89.12.34","33 marché central, 44000 Nantes",true
+6,"Construction Materials Ltd","Matériaux de construction et quincaillerie","Michel Robert","m.robert@constructmat.fr","01.78.90.12.34","56 rue de l'Industrie, 67000 Strasbourg",true
+7,"Textile Innovations","Textiles techniques et vêtements professionnels","Laure Moreau","l.moreau@textile-innov.fr","02.89.01.23.45","19 quartier textile, 59000 Lille",true
+8,"Chemical Products SARL","Produits chimiques industriels et de laboratoire","Nicolas Simon","n.simon@chemproducts.fr","03.90.12.34.56","82 zone chimique, 76000 Rouen",true
+9,"Auto Parts Express","Pièces détachées automobiles et accessoires","Celine Laurent","c.laurent@autoparts.fr","04.01.23.45.67","25 avenue de l'Automobile, 38000 Grenoble",true
+10,"Digital Solutions","Solutions numériques et services cloud","Thomas Durand","t.durand@digitalsol.fr","05.12.34.56.78","91 parc technologique, 35000 Rennes",true
+11,"Sports Equipment Pro","Équipements sportifs et matériel de fitness","Julie Girard","j.girard@sportspro.fr","01.23.45.67.89","14 centre sportif, 06000 Nice",false
+12,"Medical Supplies International","Matériel médical et équipements hospitaliers","David Rousseau","d.rousseau@medsupplies.fr","02.34.56.78.01","47 zone médicale, 34000 Montpellier",true
+13,"Energy Solutions","Solutions énergétiques renouvelables","Emma Vincent","e.vincent@energysol.fr","03.45.67.89.02","63 parc éolien, 29000 Brest",true
+14,"Food Processing Equipment","Équipements pour l'industrie agroalimentaire","Julien Leroy","j.leroy@foodprocess.fr","04.56.78.90.13","38 zone agroalimentaire, 80000 Amiens",true
+15,"Security Systems","Systèmes de sécurité et surveillance","Marine Blanc","m.blanc@securitysys.fr","05.67.89.01.24","72 boulevard sécurité, 87000 Limoges",true

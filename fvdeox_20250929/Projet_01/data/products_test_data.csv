@@ -1,0 +1,51 @@
+id,name,sku,description,price,stock_quantity,minimum_stock,category,supplier_id,is_active
+1,"Ordinateur Portable Dell XPS 13","DELL-XPS13-001","Ordinateur portable haute performance avec écran 13 pouces 4K","1299.99",25,5,"Informatique",1,true
+2,"Smartphone Samsung Galaxy S24","SAM-GAL24-001","Smartphone dernière génération avec appareil photo professionnel","899.99",45,10,"Téléphonie",1,true
+3,"Imprimante Laser HP LaserJet Pro","HP-LJ-PRO-001","Imprimante laser monochrome haute vitesse pour bureau","299.99",15,3,"Informatique",1,true
+4,"Écran Dell UltraSharp 27 pouces","DELL-US27-001","Écran professionnel 4K avec calibrage colorimétrique","459.99",8,2,"Informatique",1,true
+5,"Clavier Mécanique Logitech MX","LOG-MX-KB-001","Clavier mécanique sans fil avec rétroéclairage","129.99",32,8,"Informatique",1,true
+6,"Sac à dos écologique en chanvre","ECO-BAG-001","Sac à dos fabriqué à partir de matériaux recyclés","45.99",67,15,"Écologie",2,true
+7,"Bouteille d'eau réutilisable","ECO-BOT-001","Bouteille en acier inoxydable sans BPA","19.99",123,25,"Écologie",2,true
+8,"Panneau solaire portable 100W","ECO-SOL-001","Panneau solaire pliable pour camping et urgences","199.99",12,3,"Écologie",2,true
+9,"Produit nettoyant biodégradable","ECO-CLEAN-001","Nettoyant multi-surfaces 100% naturel","8.99",89,20,"Écologie",2,true
+10,"Roulement à billes industriel","IND-BALL-001","Roulement haute précision pour machines industrielles","89.99",156,30,"Mécanique",3,true
+11,"Moteur électrique 220V","IND-MOT-001","Moteur triphasé pour applications industrielles","456.99",23,5,"Mécanique",3,true
+12,"Courroie de transmission","IND-BELT-001","Courroie renforcée pour machines lourdes","34.99",78,15,"Mécanique",3,true
+13,"Capteur de température industriel","IND-TEMP-001","Capteur haute précision résistant aux conditions extrêmes","125.99",45,10,"Électronique",3,true
+14,"Agrafeuse de bureau premium","OFF-STAP-001","Agrafeuse métallique pour usage intensif","24.99",156,30,"Bureau",4,true
+15,"Papier A4 80g - 500 feuilles","OFF-PAP-001","Papier blanc haute qualité pour impression","4.99",234,50,"Bureau",4,true
+16,"Marqueurs permanents - Set de 12","OFF-MARK-001","Marqueurs couleurs assorties pointe fine","12.99",89,20,"Bureau",4,true
+17,"Reliure spirale plastique","OFF-REL-001","Reliures pour documents professionnels","1.99",345,75,"Bureau",4,true
+18,"Pommes bio Gala - 1kg","FOOD-APP-001","Pommes biologiques fraîches de producteurs locaux","3.99",23,10,"Alimentaire",5,true
+19,"Saumon fumé premium - 200g","FOOD-SAL-001","Saumon fumé artisanal de Norvège","15.99",34,8,"Alimentaire",5,true
+20,"Fromage de chèvre fermier","FOOD-CHE-001","Fromage artisanal au lait de chèvre","8.99",45,12,"Alimentaire",5,true
+21,"Pain complet bio","FOOD-BRE-001","Pain aux céréales biologiques","2.99",67,15,"Alimentaire",5,true
+22,"Ciment Portland - 25kg","CONST-CIM-001","Ciment haute résistance pour construction","12.99",89,20,"Construction",6,true
+23,"Perceuse sans fil 18V","CONST-DRI-001","Perceuse-visseuse avec 2 batteries lithium","89.99",34,8,"Outillage",6,true
+24,"Niveau à bulle professionnel","CONST-NIV-001","Niveau de précision pour travaux de construction","45.99",56,12,"Outillage",6,true
+25,"Casque de sécurité","CONST-CAS-001","Casque de protection conforme aux normes","19.99",78,18,"Sécurité",6,true
+26,"T-shirt technique polyester","TEX-TSH-001","T-shirt respirant pour activités sportives","15.99",124,25,"Textile",7,true
+27,"Pantalon de travail renforcé","TEX-PAN-001","Pantalon résistant avec poches multiples","35.99",67,15,"Textile",7,true
+28,"Veste polaire coupe-vent","TEX-VES-001","Veste chaude et imperméable","42.99",45,10,"Textile",7,true
+29,"Chaussettes de sport - Pack de 5","TEX-CHU-001","Chaussettes techniques anti-transpiration","9.99",89,20,"Textile",7,true
+30,"Acide sulfurique - 1L","CHEM-SUL-001","Acide concentré pour usage industriel","23.99",12,3,"Chimie",8,true
+31,"Huile hydraulique - 5L","CHEM-HUI-001","Huile pour systèmes hydrauliques","45.99",34,8,"Chimie",8,true
+32,"Solvant dégraissant - 1L","CHEM-SOL-001","Solvant puissant pour nettoyage industriel","18.99",56,12,"Chimie",8,true
+33,"Disques de frein avant","AUTO-FRE-001","Disques de frein pour véhicules légers","78.99",23,5,"Automobile",9,true
+34,"Filtre à air moteur","AUTO-FIL-001","Filtre haute filtration pour moteurs","15.99",67,15,"Automobile",9,true
+35,"Huile moteur 5W30 - 5L","AUTO-HUI-001","Huile synthétique haute performance","34.99",45,10,"Automobile",9,true
+36,"Batterie 12V 70Ah","AUTO-BAT-001","Batterie sans entretien pour démarrage","89.99",34,8,"Automobile",9,true
+37,"Ordinateur tout-en-un","DIG-AIO-001","Station de travail avec écran tactile 24 pouces","899.99",15,3,"Informatique",10,true
+38,"Serveur rack 2U","DIG-SRV-001","Serveur professionnel pour datacenter","2599.99",8,2,"Informatique",10,true
+39,"Caméra de surveillance IP","DIG-CAM-001","Caméra HD avec vision nocturne","159.99",45,10,"Sécurité",10,true
+40,"Routeur Wi-Fi 6 professionnel","DIG-RTR-001","Routeur haute performance pour entreprise","299.99",23,5,"Réseau",10,true
+41,"Ballon de football officiel","SPO-BAL-001","Ballon homologué FIFA en cuir synthétique","29.99",78,18,"Sport",11,false
+42,"Raquette de tennis pro","SPO-RAQ-001","Raquette carbone pour joueurs confirmés","149.99",2,5,"Sport",11,false
+43,"Vélo d'appartement connecté","SPO-VEL-001","Vélo stationnaire avec écran et applications","599.99",6,2,"Fitness",11,false
+44,"Haltères ajustables 2x20kg","SPO-HAL-001","Set d'haltères avec disques modulables","159.99",3,5,"Fitness",11,false
+45,"Stéthoscope médical","MED-STE-001","Stéthoscope cardiologique haute précision","89.99",34,8,"Médical",12,true
+46,"Tensiomètre électronique","MED-TEN-001","Appareil de mesure tension artérielle","45.99",56,12,"Médical",12,true
+47,"Thermomètre infrarouge","MED-THE-001","Thermomètre sans contact médical","29.99",67,15,"Médical",12,true
+48,"Masques chirurgicaux - Boîte 50","MED-MAS-001","Masques médicaux jetables Type II","8.99",123,30,"Médical",12,true
+49,"Panneau photovoltaïque 300W","ENE-PAN-001","Module solaire monocristallin haut rendement","199.99",23,5,"Énergie",13,true
+50,"Onduleur solaire 3kW","ENE-OND-001","Onduleur pour installation photovoltaïque","789.99",12,3,"Énergie",13,true
